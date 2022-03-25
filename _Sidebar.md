@@ -1,5 +1,5 @@
 # Базовые знания
-- [Начало]() 
+- [Начало](https://github.com/TheFantomKiller420/PyLoaderSa-rus-local/wiki/Начало) 
 - [События]() 
 - [Пулы]() 
 
