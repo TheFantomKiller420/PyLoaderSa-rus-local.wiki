@@ -1,0 +1,1 @@
+**PyLoader** – это загрузчик скриптов **Python** для Grand Theft Auto San Andreas Classic.  Чтобы **начать работу**, следуйте руководству по началу работы [здесь](https://github.com/user-grinch/PyLoaderSA/wiki/Getting-started).
